@@ -65,6 +65,9 @@ const en = {
   projects: {
     heading: 'Projects',
     items: [
+      { name: 'Fúria Tropical', tag: 'Open source', link: 'https://math.dev.br/furia-tropical/', linkLabel: 'Play it',
+        source: 'https://github.com/mathdevelop/furia-tropical', sourceLabel: 'Source code',
+        text: 'A 2D arcade fighting game for the browser set in Brazilian cities, with procedural pixel art, frame-based combat, and music synthesized live with the Web Audio API.' },
       { name: 'Fala Aí', tag: 'Open source', link: 'https://math.dev.br/fala-ai/', linkLabel: 'Try it',
         text: 'A web app that rewrites English text as it sounds, spelled with Portuguese letters instead of phonetic symbols, so Brazilian learners can read the pronunciation at a glance.' },
       { name: 'Shipping estimate for WooCommerce', tag: 'Open source', link: '', linkLabel: '',
@@ -156,6 +159,9 @@ const pt = {
   projects: {
     heading: 'Projetos',
     items: [
+      { name: 'Fúria Tropical', tag: 'Open Source', link: 'https://math.dev.br/furia-tropical/', linkLabel: 'Jogar',
+        source: 'https://github.com/mathdevelop/furia-tropical', sourceLabel: 'Código-fonte',
+        text: 'Jogo de luta 2D arcade para o navegador com cenários de cidades brasileiras, pixel art procedural, combate com frame data e trilha sintetizada em tempo real com a Web Audio API.' },
       { name: 'Fala Aí', tag: 'Open Source', link: 'https://math.dev.br/fala-ai/', linkLabel: 'Experimentar',
         text: 'Site que converte texto em inglês na pronúncia escrita com os sons do português, sem alfabeto fonético, para o brasileiro ler e falar melhor.' },
       { name: 'Frete na página de produto para WooCommerce', tag: 'Open Source', link: '', linkLabel: '',

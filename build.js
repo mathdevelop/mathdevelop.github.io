@@ -39,7 +39,9 @@ function page(t) {
         <span class="card__tag mono">${esc(p.tag)}</span>
         <h3>${p.link ? `<a href="${esc(p.link)}">${esc(p.name)}</a>` : esc(p.name)}</h3>
         <p>${esc(p.text)}</p>
-        ${p.link ? `<span class="card__link" aria-hidden="true">${esc(p.linkLabel)} ${icon.arrow}</span>` : ''}
+        ${p.source
+          ? `<div class="card__links">${p.link ? `<span class="card__link" aria-hidden="true">${esc(p.linkLabel)} ${icon.arrow}</span>` : ''}<a class="card__source" href="${esc(p.source)}">${icon.github}<span>${esc(p.sourceLabel)}</span></a></div>`
+          : p.link ? `<span class="card__link" aria-hidden="true">${esc(p.linkLabel)} ${icon.arrow}</span>` : ''}
       </li>`
     )
     .join('');
